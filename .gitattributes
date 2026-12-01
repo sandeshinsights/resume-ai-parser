@@ -1,0 +1,2 @@
+# Keep the HTML upload page out of GitHub's language stats
+templates/** linguist-vendored
